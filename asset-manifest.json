@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/Nexara-/static/css/main.d764ecb8.css",
+    "main.js": "/Nexara-/static/js/main.a283b2b0.js",
+    "static/js/453.fb5ddeea.chunk.js": "/Nexara-/static/js/453.fb5ddeea.chunk.js",
+    "static/media/Spinner@1x-1.0s-200px-200px.gif": "/Nexara-/static/media/Spinner@1x-1.0s-200px-200px.78db1ba36e1aa872818e.gif",
+    "index.html": "/Nexara-/index.html",
+    "main.d764ecb8.css.map": "/Nexara-/static/css/main.d764ecb8.css.map",
+    "main.a283b2b0.js.map": "/Nexara-/static/js/main.a283b2b0.js.map",
+    "453.fb5ddeea.chunk.js.map": "/Nexara-/static/js/453.fb5ddeea.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d764ecb8.css",
+    "static/js/main.a283b2b0.js"
+  ]
+}
